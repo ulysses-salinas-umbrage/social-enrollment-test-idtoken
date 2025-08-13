@@ -1,0 +1,19 @@
+{
+  "name": "social-enrollment-test-idtoken",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "jwks": "node jwks-server.js",
+    "mint": "node mint-idtoken.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "jose": "^6.0.12",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
