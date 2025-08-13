@@ -2,7 +2,7 @@ import fs from 'fs';
 import jwt from 'jsonwebtoken';
 
 // --- Adjust these to match your backend verifier ---
-const issuer   = 'http://localhost:4001/';     // must end with '/'
+const issuer   = 'http://localhost:4001/';     // same as AUTH0_DOMAIN_URL - must end with '/'
 const audience = 'auth0-app-client-id';        // same as AUTH0_AUTH_APP_CLIENT_ID in backend
 const sub      = 'facebook|1234567890';        // looks like an Auth0 social sub
 const kid      = 'dev-key-1';                  // must match your JWKS key id

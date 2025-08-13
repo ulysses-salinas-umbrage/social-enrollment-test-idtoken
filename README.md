@@ -2,7 +2,7 @@
 
 This repo helps QA/devs mint a mock `id_token` and exercise the backend `POST /signup/social` endpoint.
 
-## TL;DR
+## Steps
 
 1. **Clone this repo**.
 
@@ -37,7 +37,3 @@ This repo helps QA/devs mint a mock `id_token` and exercise the backend `POST /s
        "idToken": "PASTE_TOKEN_HERE"
      }'
    ```
-
-## Configuration
-
-See `.env.example` for configurable variables.
